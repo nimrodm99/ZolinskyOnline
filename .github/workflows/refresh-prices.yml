@@ -1,0 +1,40 @@
+name: Refresh Israeli Supermarket Prices
+
+on:
+  schedule:
+    # Daily at 03:00 UTC (05:00/06:00 Israel time)
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync official Food Transparency PriceFull catalogs
+        env:
+          SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python scripts/sync_prices.py
+
+      - name: Commit refreshed snapshot if changed
+        run: |
+          if [ -n "$(git status --porcelain data/catalogs data/catalog-meta.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/catalogs data/catalog-meta.json
+            git commit -m "chore(data): refresh daily public supermarket price snapshot"
+            git push
+          else
+            echo "No catalog changes to commit."
+          fi

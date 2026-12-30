@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="זולינסקי - קמעונאות חכמה">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="70%" stop-color="#d1fae5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </radialGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="cartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="receiptGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean circular mint backdrop with crisp teal border -->
+  <circle cx="256" cy="256" r="244" fill="url(#bgGrad)" stroke="#0f766e" stroke-width="10"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="268" cy="442" rx="158" ry="18" fill="#0f766e" opacity="0.14"/>
+
+  <!-- Decorative sparkle stars -->
+  <g fill="#f59e0b" stroke="#92400e" stroke-width="2" stroke-linejoin="round">
+    <path d="M98 112 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 z"/>
+    <path d="M418 128 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 z"/>
+    <circle cx="152" cy="78" r="6"/>
+    <circle cx="388" cy="88" r="5"/>
+  </g>
+
+  <!-- === HEROIC LONG RECEIPT HELD LIKE A SWORD (LEFT SIDE) === -->
+  <g stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Flowing paper receipt blade curving boldly up-left -->
+    <path d="M126 270
+             C114 232, 92 194, 78 148
+             C66 110, 74 72, 102 52
+             L114 68 L126 54 L138 70 L149 58
+             C136 86, 134 118, 142 152
+             C152 192, 166 228, 174 268 Z"
+          fill="url(#receiptGrad)"/>
+    <!-- Wavy receipt line marks (no text) -->
+    <g stroke="#64748b" stroke-width="3" fill="none">
+      <path d="M92 88 Q108 84 128 89"/>
+      <path d="M90 108 Q108 104 126 110"/>
+      <path d="M94 129 Q110 125 127 131"/>
+      <path d="M99 150 Q116 146 132 152"/>
+      <path d="M107 171 Q124 167 139 173"/>
+      <path d="M115 192 Q132 188 146 194"/>
+      <path d="M124 214 Q140 210 154 216"/>
+      <path d="M132 235 Q148 231 161 236"/>
+    </g>
+    <!-- Amber sword-guard ribbon / highlight near grip -->
+    <rect x="116" y="254" width="66" height="16" rx="8" transform="rotate(-14 149 262)" fill="#f59e0b"/>
+  </g>
+
+  <!-- === CHARACTER BODY (HAPPY CARTOON MAN, NO KIPPAH) === -->
+  <g stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left leg / trousers -->
+    <path d="M174 378 L168 428 L206 428 L214 378 Z" fill="#1e3a5f"/>
+    <!-- Right leg / trousers -->
+    <path d="M214 378 L224 428 L260 428 L250 374 Z" fill="#1e3a5f"/>
+    <!-- Sneakers -->
+    <path d="M156 428 C156 416, 174 414, 206 422 L208 436 L156 436 Z" fill="#f59e0b"/>
+    <path d="M222 428 C222 416, 240 414, 272 422 L274 436 L222 436 Z" fill="#f59e0b"/>
+    <!-- White shoe soles -->
+    <path d="M156 434 L208 434" stroke="#ffffff" stroke-width="3.5"/>
+    <path d="M222 434 L274 434" stroke="#ffffff" stroke-width="3.5"/>
+
+    <!-- Torso / Emerald teal shirt -->
+    <path d="M164 252
+             C164 234, 260 234, 262 252
+             L264 372
+             C264 384, 162 384, 162 372 Z"
+          fill="url(#shirtGrad)"/>
+    <!-- Crisp shirt collar -->
+    <path d="M188 242 L213 272 L238 242" fill="#ffffff"/>
+    <path d="M204 260 L213 288 L222 260" fill="#f59e0b"/>
+    <!-- Rolled sleeve left arm raising receipt -->
+    <path d="M172 262 L144 294 L166 312 L192 280" fill="url(#shirtGrad)"/>
+    <path d="M148 286 L138 266" stroke="#f7c8a2" stroke-width="22"/>
+    <path d="M148 286 L138 266" stroke="#1e293b" stroke-width="0.1"/>
+    <!-- Forearm outline -->
+    <path d="M140 288 C134 274, 134 266, 144 262 L156 276" fill="#f7c8a2"/>
+    <!-- Hand gripping receipt sword -->
+    <circle cx="148" cy="266" r="16" fill="#f7c8a2"/>
+    <path d="M138 262 L156 258 M137 268 L155 264 M140 274 L156 270" stroke="#1e293b" stroke-width="2.5"/>
+
+    <!-- Right arm pushing shopping cart handle -->
+    <path d="M250 264 L290 296 L278 318 L242 290" fill="url(#shirtGrad)"/>
+    <path d="M286 300 L312 316" stroke="#f7c8a2" stroke-width="20"/>
+    <!-- Hand holding handle -->
+    <circle cx="312" cy="316" r="14" fill="#f7c8a2"/>
+
+    <!-- Neck -->
+    <rect x="197" y="218" width="32" height="28" rx="10" fill="#f7c8a2"/>
+
+    <!-- Ears -->
+    <circle cx="152" cy="184" r="13" fill="#f7c8a2"/>
+    <circle cx="274" cy="184" r="13" fill="#f7c8a2"/>
+    <path d="M150 181 C154 181, 155 186, 151 188" fill="none" stroke="#c98f68" stroke-width="2.5"/>
+    <path d="M276 181 C272 181, 271 186, 275 188" fill="none" stroke="#c98f68" stroke-width="2.5"/>
+
+    <!-- Head (round, warm friendly proportions) -->
+    <ellipse cx="213" cy="182" rx="60" ry="64" fill="#fbd2b0"/>
+
+    <!-- Rosy joyful cheeks -->
+    <ellipse cx="176" cy="198" rx="11" ry="6" fill="#fb7185" opacity="0.35" stroke="none"/>
+    <ellipse cx="250" cy="198" rx="11" ry="6" fill="#fb7185" opacity="0.35" stroke="none"/>
+
+    <!-- Neat natural wavy dark-brown hair (EXPLICITLY NO KIPPAH / NO HAT) -->
+    <path d="M152 174
+             C146 132, 174 104, 214 104
+             C254 104, 280 130, 274 174
+             C268 156, 256 144, 240 138
+             C224 148, 200 148, 184 136
+             C168 144, 158 158, 152 174 Z"
+          fill="#5b3a24"/>
+    <!-- Natural hair highlight swooshes -->
+    <path d="M174 126 C192 114, 224 112, 246 124" fill="none" stroke="#85583a" stroke-width="4"/>
+    <path d="M188 118 C206 110, 226 110, 240 116" fill="none" stroke="#a06f4e" stroke-width="2.5"/>
+
+    <!-- Friendly eyebrows -->
+    <path d="M173 160 Q186 153 198 159" fill="none" stroke="#4a2e1c" stroke-width="4.5"/>
+    <path d="M228 159 Q240 153 253 160" fill="none" stroke="#4a2e1c" stroke-width="4.5"/>
+
+    <!-- Round dark-rimmed glasses -->
+    <circle cx="187" cy="182" r="20" fill="#ffffff" fill-opacity="0.72" stroke="#1e293b" stroke-width="5"/>
+    <circle cx="239" cy="182" r="20" fill="#ffffff" fill-opacity="0.72" stroke="#1e293b" stroke-width="5"/>
+    <!-- Bridge & side arms -->
+    <path d="M207 180 Q213 176 219 180" fill="none" stroke="#1e293b" stroke-width="4.5"/>
+    <path d="M167 180 L154 176" fill="none" stroke="#1e293b" stroke-width="4"/>
+    <path d="M259 180 L272 176" fill="none" stroke="#1e293b" stroke-width="4"/>
+    <!-- Lens shine -->
+    <path d="M176 173 L184 167" stroke="#bae6fd" stroke-width="3.5" opacity="0.9"/>
+    <path d="M228 173 L236 167" stroke="#bae6fd" stroke-width="3.5" opacity="0.9"/>
+
+    <!-- Happy sparkling eyes -->
+    <circle cx="189" cy="183" r="6" fill="#1e293b" stroke="none"/>
+    <circle cx="237" cy="183" r="6" fill="#1e293b" stroke="none"/>
+    <circle cx="191" cy="180" r="2.2" fill="#ffffff" stroke="none"/>
+    <circle cx="239" cy="180" r="2.2" fill="#ffffff" stroke="none"/>
+
+    <!-- Friendly nose -->
+    <path d="M213 188 C219 196, 217 202, 209 202" fill="none" stroke="#c98f68" stroke-width="3.5"/>
+
+    <!-- Big joyful open smile -->
+    <path d="M187 211 C198 232, 228 232, 239 211 Z" fill="#b91c1c"/>
+    <path d="M191 213 L235 213 L232 220 L194 220 Z" fill="#ffffff" stroke="none"/>
+    <path d="M187 211 C198 232, 228 232, 239 211 Z" fill="none" stroke="#1e293b" stroke-width="3.5"/>
+  </g>
+
+  <!-- === FULL OVERFLOWING GROCERY SHOPPING CART (RIGHT SIDE) === -->
+  <g stroke="#1e293b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Groceries overflowing inside cart -->
+    <!-- Baguette bread -->
+    <ellipse cx="332" cy="274" rx="14" ry="34" transform="rotate(-18 332 274)" fill="#f59e0b"/>
+    <path d="M322 256 L334 260 M325 270 L338 274 M330 284 L342 288" stroke="#b45309" stroke-width="3"/>
+    <!-- Milk carton -->
+    <path d="M352 250 L388 250 L388 308 L352 308 Z" fill="#ffffff"/>
+    <path d="M352 250 L370 236 L388 250 Z" fill="#38bdf8"/>
+    <rect x="357" y="270" width="26" height="18" rx="3" fill="#38bdf8" stroke="none"/>
+    <!-- Green broccoli / leafy lettuce -->
+    <circle cx="404" cy="276" r="20" fill="#22c55e"/>
+    <circle cx="420" cy="284" r="16" fill="#16a34a"/>
+    <circle cx="390" cy="288" r="14" fill="#4ade80"/>
+    <!-- Orange carrot sticking out -->
+    <path d="M416 266 L444 236 L430 274 Z" fill="#f97316"/>
+    <path d="M438 242 C442 228, 452 226, 448 238" fill="none" stroke="#16a34a" stroke-width="3.5"/>
+    <!-- Red apple / tomato -->
+    <circle cx="348" cy="296" r="16" fill="#ef4444"/>
+    <path d="M348 280 L351 273" stroke="#16a34a" stroke-width="3.5"/>
+    <!-- Golden lemon / banana peeking -->
+    <ellipse cx="384" cy="298" rx="18" ry="12" fill="#facc15"/>
+
+    <!-- Cart handle bar -->
+    <path d="M300 302 L322 302 L332 318" fill="none" stroke="#0f766e" stroke-width="8"/>
+    <path d="M300 302 L322 302" fill="none" stroke="#14b8a6" stroke-width="4"/>
+
+    <!-- Metal basket body -->
+    <path d="M324 306 L442 306 L422 384 L334 384 Z" fill="url(#cartGrad)" fill-opacity="0.88"/>
+    <!-- Crisp basket wire grid -->
+    <g stroke="#e2e8f0" stroke-width="2.8" opacity="0.9">
+      <line x1="330" y1="326" x2="436" y2="326"/>
+      <line x1="332" y1="346" x2="430" y2="346"/>
+      <line x1="333" y1="366" x2="426" y2="366"/>
+      <line x1="354" y1="306" x2="358" y2="384"/>
+      <line x1="382" y1="306" x2="382" y2="384"/>
+      <line x1="410" y1="306" x2="404" y2="384"/>
+    </g>
+    <!-- Basket border re-stroke -->
+    <path d="M324 306 L442 306 L422 384 L334 384 Z" fill="none" stroke="#1e293b" stroke-width="4.5"/>
+
+    <!-- Cart lower frame -->
+    <path d="M334 384 L328 408 L422 408" fill="none" stroke="#334155" stroke-width="6"/>
+
+    <!-- Wheels -->
+    <circle cx="342" cy="422" r="14" fill="#1e293b"/>
+    <circle cx="342" cy="422" r="6" fill="#f59e0b" stroke="none"/>
+    <circle cx="408" cy="422" r="14" fill="#1e293b"/>
+    <circle cx="408" cy="422" r="6" fill="#f59e0b" stroke="none"/>
+  </g>
+</svg>

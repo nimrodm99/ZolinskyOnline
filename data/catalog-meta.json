@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "synced_at": "2026-12-30T05:45:48.107136+00:00",
+  "total_items": 46751,
+  "stores": {
+    "shufersal": {
+      "label": "שופרסל",
+      "item_count": 15419,
+      "source_status": "seed_cache",
+      "size_kb": 272.4,
+      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "supabase_status": "skipped"
+    },
+    "victory": {
+      "label": "ויקטורי",
+      "item_count": 8809,
+      "source_status": "seed_cache",
+      "size_kb": 168.2,
+      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "supabase_status": "skipped"
+    },
+    "rami_levy": {
+      "label": "רמי לוי",
+      "item_count": 9530,
+      "source_status": "seed_cache",
+      "size_kb": 159.9,
+      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "supabase_status": "skipped"
+    },
+    "carrefour": {
+      "label": "קרפור",
+      "item_count": 12390,
+      "source_status": "seed_cache",
+      "size_kb": 237.5,
+      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "supabase_status": "skipped"
+    },
+    "hatzi_hinam": {
+      "label": "חצי חינם",
+      "item_count": 603,
+      "source_status": "seed_cache",
+      "size_kb": 10.0,
+      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "supabase_status": "skipped"
+    }
+  }
+}
