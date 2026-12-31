@@ -1,47 +1,50 @@
 {
   "schema_version": 1,
-  "synced_at": "2026-12-30T05:45:48.107136+00:00",
-  "total_items": 46751,
+  "synced_at": "2026-12-31T10:02:07.234708+00:00",
+  "total_items": 51835,
   "stores": {
     "shufersal": {
       "label": "שופרסל",
-      "item_count": 15419,
-      "source_status": "seed_cache",
-      "size_kb": 272.4,
-      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "item_count": 15381,
+      "source_status": "live_transparency",
+      "size_kb": 270.2,
+      "synced_at": "2026-12-31T10:02:07.234708+00:00",
       "supabase_status": "skipped"
     },
     "victory": {
       "label": "ויקטורי",
       "item_count": 8809,
-      "source_status": "seed_cache",
+      "source_status": "existing_snapshot_fallback",
       "size_kb": 168.2,
-      "synced_at": "2026-12-30T05:45:48.107136+00:00",
-      "supabase_status": "skipped"
+      "synced_at": "2026-12-31T10:02:07.234708+00:00",
+      "supabase_status": "skipped",
+      "error": "<urlopen error timed out>"
     },
     "rami_levy": {
       "label": "רמי לוי",
-      "item_count": 9530,
-      "source_status": "seed_cache",
-      "size_kb": 159.9,
-      "synced_at": "2026-12-30T05:45:48.107136+00:00",
+      "item_count": 14652,
+      "source_status": "live_transparency",
+      "size_kb": 285.8,
+      "synced_at": "2026-12-31T10:02:07.234708+00:00",
       "supabase_status": "skipped"
     },
     "carrefour": {
       "label": "קרפור",
       "item_count": 12390,
-      "source_status": "seed_cache",
-      "size_kb": 237.5,
-      "synced_at": "2026-12-30T05:45:48.107136+00:00",
-      "supabase_status": "skipped"
+      "source_status": "existing_snapshot_fallback",
+      "size_kb": 241.5,
+      "synced_at": "2026-12-31T10:02:07.234708+00:00",
+      "supabase_status": "skipped",
+      "error": "<urlopen error timed out>"
     },
     "hatzi_hinam": {
       "label": "חצי חינם",
       "item_count": 603,
-      "source_status": "seed_cache",
-      "size_kb": 10.0,
-      "synced_at": "2026-12-30T05:45:48.107136+00:00",
-      "supabase_status": "skipped"
+      "source_status": "existing_snapshot_fallback",
+      "size_kb": 9.9,
+      "synced_at": "2026-12-31T10:02:07.234708+00:00",
+      "supabase_status": "skipped",
+      "error": "HTTP Error 403: Forbidden"
     }
   }
 }
