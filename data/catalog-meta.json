@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "synced_at": "2027-01-01T10:33:11.741455+00:00",
-  "total_items": 49146,
+  "synced_at": "2027-01-02T09:48:40.167066+00:00",
+  "total_items": 41712,
   "stores": {
     "shufersal": {
       "label": "שופרסל",
-      "item_count": 15519,
+      "item_count": 15528,
       "source_status": "live_transparency",
-      "size_kb": 272.0,
-      "synced_at": "2027-01-01T10:33:11.741455+00:00",
+      "size_kb": 272.2,
+      "synced_at": "2027-01-02T09:48:40.167066+00:00",
       "supabase_status": "skipped"
     },
     "victory": {
@@ -16,16 +16,16 @@
       "item_count": 8809,
       "source_status": "existing_snapshot_fallback",
       "size_kb": 168.2,
-      "synced_at": "2027-01-01T10:33:11.741455+00:00",
+      "synced_at": "2027-01-02T09:48:40.167066+00:00",
       "supabase_status": "skipped",
       "error": "<urlopen error timed out>"
     },
     "rami_levy": {
       "label": "רמי לוי",
-      "item_count": 11825,
+      "item_count": 4382,
       "source_status": "live_transparency",
-      "size_kb": 230.7,
-      "synced_at": "2027-01-01T10:33:11.741455+00:00",
+      "size_kb": 82.6,
+      "synced_at": "2027-01-02T09:48:40.167066+00:00",
       "supabase_status": "skipped"
     },
     "carrefour": {
@@ -33,7 +33,7 @@
       "item_count": 12390,
       "source_status": "existing_snapshot_fallback",
       "size_kb": 241.5,
-      "synced_at": "2027-01-01T10:33:11.741455+00:00",
+      "synced_at": "2027-01-02T09:48:40.167066+00:00",
       "supabase_status": "skipped",
       "error": "<urlopen error timed out>"
     },
@@ -42,7 +42,7 @@
       "item_count": 603,
       "source_status": "existing_snapshot_fallback",
       "size_kb": 9.9,
-      "synced_at": "2027-01-01T10:33:11.741455+00:00",
+      "synced_at": "2027-01-02T09:48:40.167066+00:00",
       "supabase_status": "skipped",
       "error": "HTTP Error 403: Forbidden"
     }
